@@ -19,9 +19,9 @@ PRIV_PATH = BASE / "priv.pt"
 MODEL_PATH = BASE / "model.pt"
 OUTPUT_CSV = BASE / "submission.csv"
 
-BASE_URL = "http://34.63.153.158"
+BASE_URL = "http://34.63.153.158"   #DONOT CHANGE
 API_KEY = "YOUR_API_KEY_HERE"
-TASK_ID = "01-mia"
+TASK_ID = "01-mia"  #DONOT CHANGE
 
 
 
