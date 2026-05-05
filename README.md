@@ -9,12 +9,20 @@ Steps To Create The Best Results:
 
 
 Module Requirements:
+
 python
+
 torch
+
 torchvision
+
 pandas
+
 numpy
+
 scipy
+
 scikit-learn
+
 requests
 
